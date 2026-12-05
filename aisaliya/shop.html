@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>購物系統｜Aisaliya 愛莎莉亞</title>
+  <meta name="description" content="Aisaliya 線上購物：加入購物車並以 LINE 確認付款。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div data-site-header></div>
+
+  <main>
+    <section class="section">
+      <div class="section-head">
+        <h1 class="page-title">購物系統</h1>
+        <p class="lede">選購產品、放入購物車並填寫結帳資料。第一版金流為模擬流程：送出後請透過 LINE 完成確認與付款。</p>
+      </div>
+
+      <div class="shop-layout">
+        <div>
+          <h2 style="font-family: var(--font-display); font-size: 1.6rem; margin: 0 0 1rem;">產品一覽</h2>
+          <div class="product-grid" data-product-catalog></div>
+        </div>
+
+        <aside>
+          <div class="cart-panel">
+            <h2>購物車</h2>
+            <p class="empty-cart" data-cart-empty>購物車是空的。</p>
+            <div class="cart-items" data-cart-items></div>
+            <div class="cart-total">
+              <span>合計</span>
+              <span data-cart-total>NT$ 0</span>
+            </div>
+          </div>
+
+          <div class="checkout-panel">
+            <h2>結帳</h2>
+            <form class="form-grid" data-checkout-form>
+              <label>
+                姓名
+                <input name="name" type="text" required autocomplete="name" placeholder="如何稱呼您" />
+              </label>
+              <label>
+                聯絡電話
+                <input name="phone" type="tel" autocomplete="tel" placeholder="選填" />
+              </label>
+              <label>
+                Email
+                <input name="email" type="email" autocomplete="email" placeholder="選填" />
+              </label>
+              <label>
+                收件／備註
+                <textarea name="note" placeholder="地址、希望到貨時間，或其他想說的話"></textarea>
+              </label>
+              <label>
+                付款方式
+                <select name="payment">
+                  <option value="line">確認後以 LINE 完成付款（推薦）</option>
+                  <option value="mock">模擬付款（測試用）</option>
+                </select>
+              </label>
+              <button class="btn btn-primary" type="submit">送出訂單</button>
+              <p class="note">送出後不會實際扣款。請點擊下方 LINE 佔位連結與愛莎莉亞確認訂單與匯款資訊。</p>
+              <a class="btn btn-ghost" href="#line-placeholder">前往 LINE（佔位）</a>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+  <script src="js/partials.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

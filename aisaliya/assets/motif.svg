@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="40" y1="40" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6E7B2"/>
+      <stop offset="0.45" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#B8891E"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="160" y1="70" x2="160" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE8EF"/>
+      <stop offset="1" stop-color="#F0A8BC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop stop-color="#FFE9A8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="150" r="130" fill="url(#glow)"/>
+  <!-- golden lotus -->
+  <g transform="translate(160 155)">
+    <path d="M0 55 C-18 28 -42 8 -58 -8 C-36 -2 -18 8 0 28 C18 8 36 -2 58 -8 C42 8 18 28 0 55Z" fill="url(#gold)" opacity="0.95"/>
+    <path d="M0 48 C-22 18 -28 -18 -18 -42 C-8 -18 0 -2 0 18 C0 -2 8 -18 18 -42 C28 -18 22 18 0 48Z" fill="url(#petal)"/>
+    <path d="M0 50 C-38 22 -52 -6 -48 -34 C-28 -14 -10 4 0 26 C10 4 28 -14 48 -34 C52 -6 38 22 0 50Z" fill="url(#gold)" opacity="0.85"/>
+    <path d="M0 42 C-12 12 -8 -28 0 -52 C8 -28 12 12 0 42Z" fill="#FFF6D8"/>
+    <ellipse cx="0" cy="58" rx="42" ry="8" fill="#D4AF37" opacity="0.35"/>
+  </g>
+  <!-- soft cat silhouette perched -->
+  <g transform="translate(214 118)" fill="#4A2C35">
+    <ellipse cx="0" cy="18" rx="22" ry="16"/>
+    <circle cx="-2" cy="-2" r="14"/>
+    <path d="M-14 -8 L-18 -28 L-6 -14 Z"/>
+    <path d="M6 -10 L16 -30 L12 -8 Z"/>
+    <path d="M18 22 C28 18 34 28 26 36 C18 30 16 26 18 22Z"/>
+    <circle cx="-6" cy="-2" r="1.6" fill="#F6E7B2"/>
+    <circle cx="4" cy="-1" r="1.6" fill="#F6E7B2"/>
+  </g>
+</svg>
