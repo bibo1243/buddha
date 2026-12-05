@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services · 服務｜Golden Flame Studio</title>
+  <meta name="description" content="金色火焰工作室服務：ACC、風水、靈性回溯與手術、Essene、瑪哈蓮花、Insha，以及工作坊課程。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-en">Golden Flame Studio</span>
+        <span class="brand-zh">金色火焰工作室</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html"><span data-i18n-zh>首頁</span><span data-i18n-en>Home</span></a></li>
+          <li><a href="services.html" aria-current="page"><span data-i18n-zh>服務</span><span data-i18n-en>Services</span></a></li>
+          <li><a href="booking.html"><span data-i18n-zh>預約</span><span data-i18n-en>Booking</span></a></li>
+          <li><a href="articles/index.html"><span data-i18n-zh>文章</span><span data-i18n-en>Articles</span></a></li>
+          <li><button type="button" class="lang-toggle" data-lang-toggle data-lang-label>EN</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section wrap">
+    <div class="section-head">
+      <h2><span data-i18n-zh>服務說明</span><span data-i18n-en>Services</span></h2>
+      <p>
+        <span data-i18n-zh>療癒預約（1–7）與工作坊課程報名（8+）分屬兩種流程；皆可於預約頁完成全額付款（示意金流）。</span>
+        <span data-i18n-en>Healing sessions (1–7) and workshop registration (8+) are two flows; both can complete full payment on the booking page (demo PSP).</span>
+      </p>
+    </div>
+    <div id="services-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>Golden Flame Studio · Elumina</div>
+      <div><a href="booking.html"><span data-i18n-zh>前往預約</span><span data-i18n-en>Book now</span></a></div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/services-render.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.GFS.renderServices("#services-root");
+    });
+  </script>
+</body>
+</html>

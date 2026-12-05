@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden Flame Studio · 金色火焰工作室</title>
+  <meta name="description" content="金色火焰工作室 Golden Flame Studio — Elumina 的靈性療癒、風水與工作坊。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-en">Golden Flame Studio</span>
+        <span class="brand-zh">金色火焰工作室</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page"><span data-i18n-zh>首頁</span><span data-i18n-en>Home</span></a></li>
+          <li><a href="services.html"><span data-i18n-zh>服務</span><span data-i18n-en>Services</span></a></li>
+          <li><a href="booking.html"><span data-i18n-zh>預約</span><span data-i18n-en>Booking</span></a></li>
+          <li><a href="articles/index.html"><span data-i18n-zh>文章</span><span data-i18n-en>Articles</span></a></li>
+          <li><button type="button" class="lang-toggle" data-lang-toggle data-lang-label>EN</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Golden Flame Studio</h1>
+      <p class="guide">金色火焰工作室 · Elumina</p>
+      <p class="lede">
+        <span data-i18n-zh>在星空與燭火之間，Elumina 陪伴你走進靈性療癒、空間風水與覺醒課程——讓能量重新流動。</span>
+        <span data-i18n-en>Between starlight and candle glow, Elumina walks with you through spiritual healing, feng shui, and awakening courses—so energy can move again.</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="services.html"><span data-i18n-zh>認識服務</span><span data-i18n-en>Explore services</span></a>
+        <a class="btn btn-ghost" href="booking.html"><span data-i18n-zh>預約／報名</span><span data-i18n-en>Book / Register</span></a>
+      </div>
+      <div class="secondary-links">
+        <a href="articles/index.html"><span data-i18n-zh>閱讀文章</span><span data-i18n-en>Read articles</span></a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-head">
+        <h2><span data-i18n-zh>關於 Elumina</span><span data-i18n-en>About Elumina</span></h2>
+      </div>
+      <p class="about-block">
+        <span data-i18n-zh>我是 Elumina。我在金色火焰工作室裡，以靈性療癒、能量風水與課程，陪人回到自己內在的光——溫柔、清晰、可被觸及。</span>
+        <span data-i18n-en>I am Elumina. At Golden Flame Studio I offer spiritual healing, energetic feng shui, and courses that help people return to their inner light—gentle, clear, and reachable.</span>
+      </p>
+    </section>
+
+    <section class="section wrap" id="services-preview">
+      <div class="section-head">
+        <h2><span data-i18n-zh>服務與課程</span><span data-i18n-en>Services & courses</span></h2>
+        <p>
+          <span data-i18n-zh>先認識每一項療癒與課程；準備好時，再進入預約與全額付款。</span>
+          <span data-i18n-en>Meet each healing offering and course; when you are ready, continue to booking and full payment.</span>
+        </p>
+      </div>
+      <div id="home-services"></div>
+      <p style="margin-top:1.5rem">
+        <a class="btn btn-ghost" href="booking.html"><span data-i18n-zh>前往預約</span><span data-i18n-en>Go to booking</span></a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="color:var(--gold-bright)">Golden Flame Studio</strong><br />
+        金色火焰工作室 · Elumina
+      </div>
+      <div>
+        <span data-i18n-zh>獨立公開站 · 價格為設定檔占位</span>
+        <span data-i18n-en>Independent public site · prices are config placeholders</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/services-render.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.GFS.renderServices("#home-services");
+    });
+  </script>
+</body>
+</html>
