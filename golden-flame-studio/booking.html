@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Booking · 預約｜Golden Flame Studio</title>
+  <meta name="description" content="金色火焰工作室站內預約與課程報名：訪客結帳、全額付款示意、設定檔時段。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-en">Golden Flame Studio</span>
+        <span class="brand-zh">金色火焰工作室</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html"><span data-i18n-zh>首頁</span><span data-i18n-en>Home</span></a></li>
+          <li><a href="services.html"><span data-i18n-zh>服務</span><span data-i18n-en>Services</span></a></li>
+          <li><a href="booking.html" aria-current="page"><span data-i18n-zh>預約</span><span data-i18n-en>Booking</span></a></li>
+          <li><a href="articles/index.html"><span data-i18n-zh>文章</span><span data-i18n-en>Articles</span></a></li>
+          <li><button type="button" class="lang-toggle" data-lang-toggle data-lang-label>EN</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section wrap">
+    <div class="section-head">
+      <h2><span data-i18n-zh>預約與報名</span><span data-i18n-en>Booking & registration</span></h2>
+      <p>
+        <span data-i18n-zh>無需註冊。選擇服務與時段，填寫聯絡資料後全額付款（占位示意）。時段維護於 <code>config/schedule.json</code>，價格於 <code>config/services.json</code>。</span>
+        <span data-i18n-en>No account needed. Choose a service and slot, leave your contact details, then pay in full (placeholder). Slots live in <code>config/schedule.json</code>; prices in <code>config/services.json</code>.</span>
+      </p>
+    </div>
+    <div id="booking-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>Golden Flame Studio · Elumina</div>
+      <div>
+        <span data-i18n-zh>示意付款僅存於瀏覽器本機</span>
+        <span data-i18n-en>Demo payments stay in your browser only</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/services-render.js"></script>
+  <script src="js/booking.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.GFS.initBooking("#booking-root");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "timezone": "Asia/Taipei",
+  "note": {
+    "zh": "時段由設定檔維護；以下為占位行程，可直接改 JSON。",
+    "en": "Slots are config-maintained; placeholder schedule—edit this JSON."
+  },
+  "slots": [
+    { "id": "s1", "serviceId": "acc", "start": "2026-04-12T10:00:00+08:00", "seats": 1 },
+    { "id": "s2", "serviceId": "acc", "start": "2026-04-19T14:00:00+08:00", "seats": 1 },
+    { "id": "s3", "serviceId": "fengshui", "start": "2026-04-13T11:00:00+08:00", "seats": 1 },
+    { "id": "s4", "serviceId": "regression", "start": "2026-04-15T19:00:00+08:00", "seats": 1 },
+    { "id": "s5", "serviceId": "surgery", "start": "2026-04-18T15:00:00+08:00", "seats": 1 },
+    { "id": "s6", "serviceId": "essene", "start": "2026-04-25T13:00:00+08:00", "seats": 8 },
+    { "id": "s7", "serviceId": "maha-lotus", "start": "2026-04-14T16:00:00+08:00", "seats": 1 },
+    { "id": "s8", "serviceId": "insha", "start": "2026-04-16T10:30:00+08:00", "seats": 1 },
+    { "id": "s9", "serviceId": "maha-lotus", "start": "2026-04-22T20:00:00+08:00", "seats": 1 },
+    { "id": "s10", "serviceId": "insha", "start": "2026-04-28T11:00:00+08:00", "seats": 1 }
+  ],
+  "courseRounds": [
+    {
+      "id": "c1",
+      "serviceId": "pet-comm",
+      "title": { "zh": "2026 春季班", "en": "Spring 2026" },
+      "start": "2026-05-03T19:30:00+08:00",
+      "seats": 12
+    },
+    {
+      "id": "c2",
+      "serviceId": "guardian-angel",
+      "title": { "zh": "五月場", "en": "May cohort" },
+      "start": "2026-05-10T14:00:00+08:00",
+      "seats": 15
+    },
+    {
+      "id": "c3",
+      "serviceId": "tarot",
+      "title": { "zh": "初階四堂", "en": "Foundations · 4 sessions" },
+      "start": "2026-05-17T19:00:00+08:00",
+      "seats": 10
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "brand": {
+    "zh": "金色火焰工作室",
+    "en": "Golden Flame Studio",
+    "guide": "Elumina"
+  },
+  "bookable": [
+    {
+      "id": "acc",
+      "number": 1,
+      "type": "session",
+      "name": { "zh": "Alpha Chi Consultant (ACC)", "en": "Alpha Chi Consultant (ACC)" },
+      "summary": {
+        "zh": "以 ACC 諮詢架構梳理能量與生命課題，陪你看清下一步。",
+        "en": "ACC-guided consulting to clarify energetic patterns and your next step."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 90,
+      "priceTwd": 3200
+    },
+    {
+      "id": "fengshui",
+      "number": 2,
+      "type": "session",
+      "name": { "zh": "空間能量風水／身體風水", "en": "Space & Body Feng Shui" },
+      "summary": {
+        "zh": "調整空間與身體能量場，讓居所與身心重新對齊。",
+        "en": "Rebalance space and body energy fields so home and self align again."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 120,
+      "priceTwd": 4800
+    },
+    {
+      "id": "regression",
+      "number": 3,
+      "type": "session",
+      "name": { "zh": "靈性老師服務 — 靈性回溯", "en": "Spiritual Regression" },
+      "summary": {
+        "zh": "溫柔進入靈性回溯，看見卡住的記憶與契約，鬆開重複劇本。",
+        "en": "A gentle regression journey to meet stuck memories and release repeating scripts."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 120,
+      "priceTwd": 4500
+    },
+    {
+      "id": "surgery",
+      "number": 4,
+      "type": "session",
+      "name": { "zh": "靈性大師服務 — 靈性手術", "en": "Spiritual Surgery" },
+      "summary": {
+        "zh": "深度靈性手術療程，清理能量結構中的阻塞與創傷印記。",
+        "en": "Deep spiritual surgery to clear energetic blocks and imprinted wounds."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 90,
+      "priceTwd": 5600
+    },
+    {
+      "id": "essene",
+      "number": 5,
+      "type": "session",
+      "name": { "zh": "厄色尼 Essene 工作坊", "en": "Essene Workshop" },
+      "summary": {
+        "zh": "厄色尼傳統的光與呼吸練習，喚醒內在聖殿。",
+        "en": "Essene light and breath practices to awaken the inner sanctuary."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 180,
+      "priceTwd": 3800
+    },
+    {
+      "id": "maha-lotus",
+      "number": 6,
+      "type": "session",
+      "name": { "zh": "瑪哈蓮花療癒", "en": "Maha Lotus Healing" },
+      "summary": {
+        "zh": "瑪哈蓮花能量療癒，滋養心輪與生命力。",
+        "en": "Maha Lotus energy healing to nourish the heart center and life force."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 75,
+      "priceTwd": 3600
+    },
+    {
+      "id": "insha",
+      "number": 7,
+      "type": "session",
+      "name": { "zh": "Insha 療癒", "en": "Insha Healing" },
+      "summary": {
+        "zh": "Insha 療癒場，安住當下、修復細微能量流動。",
+        "en": "Insha healing field to rest in presence and restore subtle flow."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "durationMinutes": 75,
+      "priceTwd": 3600
+    }
+  ],
+  "courses": [
+    {
+      "id": "pet-comm",
+      "number": 9,
+      "type": "course",
+      "name": { "zh": "寵物溝通", "en": "Pet Communication" },
+      "summary": {
+        "zh": "學習傾聽動物夥伴的訊息，深化人與寵物的連結。",
+        "en": "Learn to hear your animal companions and deepen the bond you share."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "sessions": 4,
+      "priceTwd": 8800
+    },
+    {
+      "id": "guardian-angel",
+      "number": 10,
+      "type": "course",
+      "name": { "zh": "守護天使在你身邊", "en": "Guardian Angels Beside You" },
+      "summary": {
+        "zh": "認識並連結守護天使，讓日常有光可依。",
+        "en": "Meet and connect with your guardian angels so everyday life has light to lean on."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "sessions": 3,
+      "priceTwd": 7200
+    },
+    {
+      "id": "tarot",
+      "number": 11,
+      "type": "course",
+      "name": { "zh": "塔羅牌", "en": "Tarot" },
+      "summary": {
+        "zh": "塔羅作為鏡子與對話，看見潛意識正在說的話。",
+        "en": "Tarot as mirror and dialogue—see what the subconscious is saying."
+      },
+      "delivery": { "zh": "線上／實體可標", "en": "Online or in person" },
+      "sessions": 4,
+      "priceTwd": 7800
+    }
+  ],
+  "category": {
+    "id": "workshops",
+    "number": 8,
+    "name": { "zh": "工作坊課程", "en": "Workshops & Courses" },
+    "summary": {
+      "zh": "課程與工作坊總類；以下項目皆為報名制。",
+      "en": "Category for workshops and courses; items below use registration."
+    }
+  }
+}
