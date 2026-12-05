@@ -9,11 +9,50 @@
   }
 
   const path = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  const growthPages = new Set([
+    "growth.html",
+    "growth-yu-guang.html",
+    "growth-love-factory.html",
+    "growth-akasha-chakra.html",
+  ]);
+
   document.querySelectorAll(".site-nav a[data-page]").forEach((link) => {
     if (link.getAttribute("data-page") === path) {
       link.setAttribute("aria-current", "page");
     }
   });
+
+  const growthGroup = document.querySelector('[data-nav-group="growth"]');
+  const growthToggle = document.querySelector("[data-growth-toggle]");
+  const growthMenu = document.getElementById("growth-submenu");
+
+  if (growthGroup && growthPages.has(path)) {
+    growthGroup.classList.add("is-active");
+  }
+
+  function setGrowthOpen(open) {
+    if (!growthGroup || !growthToggle || !growthMenu) return;
+    growthGroup.classList.toggle("open", open);
+    growthToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    growthMenu.hidden = !open;
+  }
+
+  if (growthToggle && growthMenu) {
+    growthToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setGrowthOpen(growthMenu.hidden);
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!growthGroup.contains(event.target)) {
+        setGrowthOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setGrowthOpen(false);
+    });
+  }
 
   updateCartBadge();
 })();
