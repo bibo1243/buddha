@@ -30,6 +30,22 @@ GREEK = {
     "Ψ": "Psi", "Ω": "omega",
 }
 
+# MathML <mover> accent character -> OMML m:acc combining character
+_ACCENT_CHARS = {
+    "^": "\u0302", "\u02c6": "\u0302",   # \hat, \widehat
+    "\u00af": "\u0305",                  # \bar
+    "~": "\u0303", "\u02dc": "\u0303",   # \tilde, \widetilde
+    "\u02d9": "\u0307",                  # \dot
+    "\u00a8": "\u0308",                  # \ddot
+    "\u02c7": "\u030c",                  # \check
+    "\u02d8": "\u0306",                  # \breve
+    "\u00b4": "\u0301",                  # \acute
+    "`": "\u0300",                       # \grave
+}
+
+# Stretchy over-characters rendered as m:groupChr (\overrightarrow, \overleftarrow, \overbrace)
+_GROUP_CHARS = {"\u2192", "\u2190", "\u2194", "\u23de"}
+
 
 def normalize_latex_input(latex_str: str) -> str:
     """Rewrite known unsupported convenience macros into standard LaTeX.
@@ -357,12 +373,22 @@ def _convert_mathml_node(node) -> str:
         base = parts[0] if parts else ""
         over = parts[1] if len(parts) > 1 else ""
         over_text = "".join(node[1].itertext()) if len(node) > 1 else ""
-        if over_text == "\u203e" or over_text == "_":
+        over_local = etree.QName(node[1]).localname if len(node) > 1 else ""
+        # latex2mathml emits U+2192 for both \vec (stretchy="true") and \overrightarrow
+        is_vec = over_text == "\u2192" and node[1].get("stretchy") == "true"
+        if over_text in ("\u203e", "_", "\u2015"):
             result = f'<m:bar><m:barPr><m:pos m:val="top"/></m:barPr><m:e>{base}</m:e></m:bar>'
-        elif over_text == "\u02c7":
-            result = f'<m:bar><m:barPr><m:pos m:val="top"/></m:barPr><m:e>{base}</m:e></m:bar>'
+        elif is_vec or (over_local == "mo" and over_text in _ACCENT_CHARS):
+            chr_val = "\u20d7" if is_vec else _ACCENT_CHARS[over_text]
+            result = f'<m:acc><m:accPr><m:chr m:val="{chr_val}"/></m:accPr><m:e>{base}</m:e></m:acc>'
+        elif over_local == "mo" and over_text in _GROUP_CHARS:
+            result = (
+                f'<m:groupChr><m:groupChrPr><m:chr m:val="{over_text}"/>'
+                f'<m:pos m:val="top"/><m:vertJc m:val="bottom"/></m:groupChrPr>'
+                f'<m:e>{base}</m:e></m:groupChr>'
+            )
         else:
-            result = base  # fallback, just show base
+            result = f'<m:limUpp><m:e>{base}</m:e><m:lim>{over}</m:lim></m:limUpp>'
 
     elif local == "munder":
         parts = _split_children(node)

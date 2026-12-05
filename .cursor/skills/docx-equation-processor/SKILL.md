@@ -134,6 +134,8 @@ In non-Windows or headless environments, produce native OMML and explain that Ma
 
 The scripts are derived from `fuwenhao12/academic-ref-inserter`'s `academic-formula-inserter`. Verify the upstream license before redistribution.
 
+Local patch (this repo, on top of SpeedSkills v0.1.4): `latex_omml_converter.py` maps MathML `<mover>` accents to OMML instead of dropping them. `\vec` becomes `<m:acc>` with U+20D7. `\hat`, `\bar`, `\tilde`, `\dot`, `\ddot`, `\check`, `\breve`, `\acute` and `\grave` become `<m:acc>` with the matching combining character. `\overrightarrow`, `\overleftarrow` and `\overbrace` become `<m:groupChr>` at the top. `\overline` becomes `<m:bar>`, and `\overset` becomes `<m:limUpp>`. Regression tests are in `tests/test_accents.py`.
+
 ## Dependencies
 
 Required for bundled Python scripts:
